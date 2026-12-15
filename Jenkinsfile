@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     environment {
-        IMAGE_NAME = 'Razinmd/two-tier-todo'
+        IMAGE_NAME = 'razinmd/two-tier-todo'
         REGISTRY_CREDENTIALS = 'dockerhub-creds'
     }
 
